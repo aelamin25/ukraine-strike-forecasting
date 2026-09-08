@@ -1,0 +1,7 @@
+contrast,k,gap_percentage_points,ci95_low,ci95_high,dm_t
+Rank ensemble - logit,50,+2.1,+1.6,+2.6,7.8
+Rank ensemble - logit,100,+4.6,+4.1,+5.0,19.4
+Rank ensemble - logit,250,+3.9,+3.3,+4.4,13.7
+Value ensemble - logit,50,+2.0,+1.5,+2.5,8.0
+Value ensemble - logit,100,+4.3,+3.8,+4.7,19.4
+Value ensemble - logit,250,+3.7,+3.3,+4.2,13.7

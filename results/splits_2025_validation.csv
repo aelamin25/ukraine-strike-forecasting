@@ -1,0 +1,17 @@
+split,rows,base_rate_pct,model,pr_auc,roc_auc,top50_coverage,top100_coverage,top250_coverage,r2_vs_training_mean
+Overall,456010,3.04,GBRT,0.675,0.973,0.663,0.860,0.959,0.475
+Overall,456010,3.04,Rank ensemble,0.670,0.973,0.662,0.860,0.958,
+Overall,456010,3.04,Logit,0.639,0.959,0.642,0.814,0.919,0.408
+Overall,456010,3.04,OLS,0.667,0.969,0.661,0.857,0.954,0.441
+Deep rear ($>$200 km),265889,0.82,GBRT,0.685,0.974,0.861,0.918,0.963,0.502
+Deep rear ($>$200 km),265889,0.82,Rank ensemble,0.676,0.978,0.854,0.917,0.966,
+Deep rear ($>$200 km),265889,0.82,Logit,0.660,0.960,0.811,0.860,0.926,0.461
+Deep rear ($>$200 km),265889,0.82,OLS,0.675,0.961,0.853,0.900,0.935,0.484
+"Hard cases (no strike, 30 days)",394456,0.19,GBRT,0.009,0.821,0.214,0.358,0.637,0.049
+"Hard cases (no strike, 30 days)",394456,0.19,Rank ensemble,0.008,0.836,0.197,0.362,0.656,
+"Hard cases (no strike, 30 days)",394456,0.19,Logit,0.009,0.784,0.203,0.339,0.535,0.040
+"Hard cases (no strike, 30 days)",394456,0.19,OLS,0.007,0.771,0.177,0.318,0.572,0.033
+Never occupied,366110,1.59,GBRT,0.591,0.970,0.772,0.884,0.959,0.393
+Never occupied,366110,1.59,Rank ensemble,0.580,0.972,0.772,0.881,0.956,
+Never occupied,366110,1.59,Logit,0.540,0.954,0.727,0.820,0.911,0.319
+Never occupied,366110,1.59,OLS,0.577,0.963,0.771,0.879,0.944,0.350
