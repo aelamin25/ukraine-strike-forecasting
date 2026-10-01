@@ -1,4 +1,4 @@
-# Forecasting Russian air and drone strikes in Ukraine
+# Predicting Russian air and drone strikes in Ukraine
 
 MSc dissertation, Data Science and Public Policy, University College London, 2026. Supervised by Prof. Stephen Hansen.
 
