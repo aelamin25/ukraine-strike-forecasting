@@ -1,6 +1,6 @@
 # Predicting Russian air and drone strikes in Ukraine
 
-MSc dissertation, Data Science and Public Policy, University College London, 2026. Supervised by Prof. Stephen Hansen.
+**UCL MSc dissertation, awarded a distinction.** Data Science and Public Policy, 2026. Supervised by Prof. Stephen Hansen.
 
 **The question.** Do machine-learning models beat additive models (linear regression and its relatives) at predicting Russian air and drone strikes on Ukrainian communities a day ahead?
 
